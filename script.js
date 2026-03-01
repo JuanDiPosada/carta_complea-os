@@ -1,17 +1,24 @@
 const PEOPLE = [
   {
     name: "isabela",
-    day: 12,
-    specialWord: "magia",
-    message: "Eres pura magia en nuestras vidas. Que este día esté lleno de todo lo que te hace brillar. Te queremos muchísimo.",
+    day: 11,
+    specialWord: "decidida",
+    message: "feliz cumpleaños isa, espero que tengas un gran dia, eres una gran persona creo que todos los que tenemos la suerte de conocerte sabemos que eres grande, alguien que siempre va a lograr lo que se propone y que siempre logra lo que quiere a pesar de las dificultades, todos deberian tener la suerte de conocerte y poder disfrutar de tu amistad, abrazotes.",
   },
   {
-    name: "juan",
-    day: 20,
-    specialWord: "aventura",
-    message: "Que este año sea la mejor aventura de todas. Cada momento contigo es una historia que vale la pena contar. Feliz día.",
+    name: "sofia",
+    day: 13,
+    specialWord: "fuerte",
+    message: "sof, aveces me pregunto que buen acto hice en mi vida para merecer tu amistad, eres una persona que llena de luz a todos los que te rodean, te mereces todo lo bueno que te pase en la vida y cariño de todos los que te queremos, espero que sigamos sumando mas años de amistad, te quiero mucho, feliz cumple.",
   },
+  {
+    name: "camila",
+    day: 11,
+    specialWord: "animales",
+    message: "zozo, feliz cumple con retrazo, apenas se me ocurrio est",
+  }
 ];
+//mejor esto dejarlo en una base de datos a futuro, creo que los datos son algo sensibles.
 
 document.getElementById('openBtn').addEventListener('click', () => {
   const name = document.getElementById('inp-name').value.toLowerCase().trim();
