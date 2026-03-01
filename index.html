@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carta de Cumpleaños</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,400;1,300;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="stage" id="stage">
+
+    <!-- LEFT: letter -->
+    <div class="panel-letter" id="panelLetter">
+      <div class="letter-inner">
+        <div class="letter-heading">feliz cumpleaños</div>
+        <div class="letter-recipient" id="letterRecipient"></div>
+        <p class="letter-body" id="letterMsg"></p>
+        <div class="letter-footer">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT: form -->
+    <div class="panel-form" id="panelForm">
+      <div class="form-title">feliz cumpleaños</div>
+      <p class="form-sub">hay un mensaje bonito para ti</p>
+
+      <div class="field">
+        <label>Nombre</label>
+        <input id="inp-name" placeholder="tu nombre" autocomplete="off" />
+      </div>
+      <div class="field">
+        <label>Día de cumpleaños</label>
+        <input id="inp-day" type="number" min="1" max="31" placeholder="ej. 12" />
+      </div>
+      <div class="field">
+        <label>Palabra especial</label>
+        <input id="inp-word" placeholder="la que sabes" autocomplete="off" />
+      </div>
+
+      <button class="btn" id="openBtn"><span>abrir carta</span></button>
+      <div class="error-msg" id="errorMsg"></div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
